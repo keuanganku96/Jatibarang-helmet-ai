@@ -3,7 +3,6 @@ import { supabase, supabaseConfigured } from "./supabase.js";
 import JsBarcode from "jsbarcode";
 
 const money = value => new Intl.NumberFormat("id-ID", { style: "currency", currency: "IDR", maximumFractionDigits: 0 }).format(Number(value) || 0);
-const BUSINESS_ID = "8552ecbe-a62e-41b9-b274-b855f6b5e37b";
 const NAV = [["Dashboard","▦"],["Kasir","▣"],["Piutang Pelanggan","Rp"],["Retur Penjualan","↩"],["Produk & Stok","▤"],["Stok Opname","▧"],["Transfer Stok","⇄"],["Pembelian","⇧"],["Retur Pembelian","↩"],["Pemasok","♧"],["Pelanggan","♙"],["Loyalty Point","★"],["Garansi","✓"],["Laporan","▥"],["Keuangan","Rp"],["Karyawan & Shift","♙"],["Pengaturan","⚙"]];
 
 function getStaffDeviceId(){let id=localStorage.getItem("smartpos_device_id");if(!id){id=crypto.randomUUID();localStorage.setItem("smartpos_device_id",id);}return id;}
